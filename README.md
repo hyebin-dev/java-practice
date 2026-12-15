@@ -1,4 +1,4 @@
-# java-practice
+# Java 문제 풀이 · 주차별 연습
 
 주차별로 Java 문제를 풀면서 **기초 → 중급 → 심화**를 단계적으로 연습하고 정리하는 저장소입니다.  
 코딩테스트 기본기와 Java 문법/자료구조 감각을 꾸준히 유지하는 게 목표예요.
@@ -51,15 +51,17 @@ week03/
 ---
 
 ## 실행 방법
-각 문제는 **단일 Java 파일 단위**로 작성되어 있습니다.  
-IDE에서 파일을 열어 실행하거나, 콘솔에서 실행할 경우:
-```bash
-javac 파일명.java
-java 파일명
+저장소 루트에서 아래 예제를 컴파일해 봅니다. 소스 첫 줄의 `package week01.advanced;`를 실행할 클래스 이름 앞에 붙여야 합니다.
+
+```sh
+javac -encoding UTF-8 -d out week01/advanced/SnailArray.java
+java -cp out week01.advanced.SnailArray
 ```
 
----
+숫자 `4`를 입력하면 1부터 16까지 시계 방향으로 채운 4×4 배열이 출력됩니다. [이미 채운 칸을 확인하는 풀이](week01/advanced/SnailArray.java)와 [경계 축소 풀이](week01/advanced/SnailArray2.java)를 비교할 수 있습니다.
 
-## 링크
-- 블로그: https://hyebin-dev.github.io  
-- Projects: https://hyebin-dev.github.io/projects
+## 관련 기록
+
+- [2차원 배열 예제 복습](https://hyebin-dev.github.io/posts/week01-review/)
+- [주차별 Java 연습 방법](https://hyebin-dev.github.io/posts/java-practice-routine/)
+- [플랫폼별 Java 코딩테스트 풀이](https://github.com/hyebin-dev/java-coding-test)
