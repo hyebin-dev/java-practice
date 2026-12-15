@@ -65,3 +65,11 @@ java -cp out week01.advanced.SnailArray
 - [2차원 배열 예제 복습](https://hyebin-dev.github.io/posts/week01-review/)
 - [주차별 Java 연습 방법](https://hyebin-dev.github.io/posts/java-practice-routine/)
 - [플랫폼별 Java 코딩테스트 풀이](https://github.com/hyebin-dev/java-coding-test)
+
+## 복습 범위 및 저장소 구분
+
+- 주차별 알고리즘 풀이와 여러 접근법 비교: 이 저장소의 `week01`~`week03`.
+- Java 문법, 객체지향, 스트림, 파일 입출력 등 수업 실습: [java_25-09-22](https://github.com/hyebin-dev/java_25-09-22).
+- 채점 플랫폼에서 통과한 문제와 복습 관리: [java-coding-test](https://github.com/hyebin-dev/java-coding-test).
+
+동일 주제를 학습하더라도 수업 원본과 독립 연습은 역할이 다르므로 임의로 합치거나 삭제하지 않습니다. 복습할 때는 입력 조건·경계값·시간 복잡도를 먼저 설명한 뒤 다른 풀이와 비교합니다.
